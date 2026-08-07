@@ -1,0 +1,47 @@
+{
+  "title": "GlobalDays",
+  "flows": {
+    "portable": [
+      "Festividades JSON",
+      "Normalizar calendario",
+      "Generar copy",
+      "Componer arte",
+      "Validar",
+      "Empaquetar",
+      "Paquete de campaña"
+    ],
+    "local": [
+      "Synthetic fixtures",
+      "Python · GlobalDays",
+      "Contract tests",
+      "Local artifacts"
+    ],
+    "aws": [
+      "Calendario",
+      "EventBridge Scheduler",
+      "Step Functions",
+      "Bedrock",
+      "ECS · compositor",
+      "S3 · paquetes",
+      "Aprobación"
+    ],
+    "gcp": [
+      "Calendario",
+      "Cloud Scheduler",
+      "Workflows",
+      "Vertex AI",
+      "Cloud Run · compositor",
+      "Cloud Storage",
+      "Aprobación"
+    ],
+    "azure": [
+      "Calendario",
+      "Timer trigger",
+      "Durable Functions",
+      "Azure AI Foundry",
+      "Container Apps",
+      "Blob Storage",
+      "Aprobación"
+    ]
+  }
+}

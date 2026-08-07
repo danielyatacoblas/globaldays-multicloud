@@ -1,0 +1,29 @@
+[
+  {
+    "country_code": "PE",
+    "country": "Perú",
+    "holiday": "Fiestas Patrias",
+    "date": "2026-07-28",
+    "language": "es",
+    "timezone": "America/Lima",
+    "colors": ["#D91023", "#FFFFFF"]
+  },
+  {
+    "country_code": "BR",
+    "country": "Brasil",
+    "holiday": "Dia da Independência",
+    "date": "2026-09-07",
+    "language": "pt",
+    "timezone": "America/Sao_Paulo",
+    "colors": ["#009C3B", "#FFDF00"]
+  },
+  {
+    "country_code": "IN",
+    "country": "India",
+    "holiday": "Independence Day",
+    "date": "2026-08-15",
+    "language": "en",
+    "timezone": "Asia/Kolkata",
+    "colors": ["#FF9933", "#138808"]
+  }
+]

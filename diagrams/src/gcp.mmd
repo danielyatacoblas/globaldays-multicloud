@@ -1,0 +1,16 @@
+flowchart LR
+    N0["Calendario"]
+    N1["Cloud Scheduler"]
+    N2["Workflows"]
+    N3["Vertex AI"]
+    N4["Cloud Run · compositor"]
+    N5["Cloud Storage"]
+    N6["Aprobación"]
+    N0 --> N1
+    N1 --> N2
+    N2 --> N3
+    N3 --> N4
+    N4 --> N5
+    N5 --> N6
+    classDef title fill:#0f172a,color:#f8fafc,stroke:#38bdf8
+    class N0 title
