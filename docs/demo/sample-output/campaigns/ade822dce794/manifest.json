@@ -1,0 +1,25 @@
+{
+  "campaign_id": "ade822dce794",
+  "country_code": "IN",
+  "holiday": "Independence Day",
+  "publish_at_utc": "2026-08-15T03:30:00+00:00",
+  "publish_timezone": "Asia/Kolkata",
+  "copy": "Celebrate Independence Day: a story that brings us together",
+  "alt_text": "Campaña de Independence Day para India, con colores de su bandera.",
+  "hashtags": [
+    "#GlobalDays",
+    "#IN"
+  ],
+  "assets": {
+    "instagram_square": "campaigns/ade822dce794/instagram-square.svg"
+  },
+  "generation": {
+    "adapter": "deterministic-local",
+    "external_ai_called": false
+  },
+  "approval": {
+    "required": true,
+    "approved_by": null
+  },
+  "auto_publish": false
+}

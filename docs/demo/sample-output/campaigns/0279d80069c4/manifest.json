@@ -1,0 +1,25 @@
+{
+  "campaign_id": "0279d80069c4",
+  "country_code": "BR",
+  "holiday": "Dia da Independência",
+  "publish_at_utc": "2026-09-07T12:00:00+00:00",
+  "publish_timezone": "America/Sao_Paulo",
+  "copy": "Celebre Dia da Independência: uma história que nos une",
+  "alt_text": "Campaña de Dia da Independência para Brasil, con colores de su bandera.",
+  "hashtags": [
+    "#GlobalDays",
+    "#BR"
+  ],
+  "assets": {
+    "instagram_square": "campaigns/0279d80069c4/instagram-square.svg"
+  },
+  "generation": {
+    "adapter": "deterministic-local",
+    "external_ai_called": false
+  },
+  "approval": {
+    "required": true,
+    "approved_by": null
+  },
+  "auto_publish": false
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" role="img" aria-label="Campaña de Independence Day para India, con colores de su bandera.">
+  <rect width="1080" height="1080" fill="#FF9933"/>
+  <path d="M0 760 L1080 380 L1080 1080 L0 1080Z" fill="#138808"/>
+  <rect x="90" y="115" width="900" height="430" rx="32" fill="#ffffff" fill-opacity="0.94"/>
+  <text x="540" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="60" font-weight="700" fill="#0f172a">Independence Day</text>
+  <text x="540" y="390" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" fill="#334155">India</text>
+  <text x="540" y="955" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" fill="#ffffff">#GlobalDays · revisión humana requerida</text>
+</svg>

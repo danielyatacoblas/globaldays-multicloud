@@ -1,0 +1,77 @@
+[
+  {
+    "campaign_id": "9bc6805a0a61",
+    "country_code": "PE",
+    "holiday": "Fiestas Patrias",
+    "publish_at_utc": "2026-07-28T14:00:00+00:00",
+    "publish_timezone": "America/Lima",
+    "copy": "Celebremos Fiestas Patrias: una historia que nos une",
+    "alt_text": "Campaña de Fiestas Patrias para Perú, con colores de su bandera.",
+    "hashtags": [
+      "#GlobalDays",
+      "#PE"
+    ],
+    "assets": {
+      "instagram_square": "campaigns/9bc6805a0a61/instagram-square.svg"
+    },
+    "generation": {
+      "adapter": "deterministic-local",
+      "external_ai_called": false
+    },
+    "approval": {
+      "required": true,
+      "approved_by": null
+    },
+    "auto_publish": false
+  },
+  {
+    "campaign_id": "0279d80069c4",
+    "country_code": "BR",
+    "holiday": "Dia da Independência",
+    "publish_at_utc": "2026-09-07T12:00:00+00:00",
+    "publish_timezone": "America/Sao_Paulo",
+    "copy": "Celebre Dia da Independência: uma história que nos une",
+    "alt_text": "Campaña de Dia da Independência para Brasil, con colores de su bandera.",
+    "hashtags": [
+      "#GlobalDays",
+      "#BR"
+    ],
+    "assets": {
+      "instagram_square": "campaigns/0279d80069c4/instagram-square.svg"
+    },
+    "generation": {
+      "adapter": "deterministic-local",
+      "external_ai_called": false
+    },
+    "approval": {
+      "required": true,
+      "approved_by": null
+    },
+    "auto_publish": false
+  },
+  {
+    "campaign_id": "ade822dce794",
+    "country_code": "IN",
+    "holiday": "Independence Day",
+    "publish_at_utc": "2026-08-15T03:30:00+00:00",
+    "publish_timezone": "Asia/Kolkata",
+    "copy": "Celebrate Independence Day: a story that brings us together",
+    "alt_text": "Campaña de Independence Day para India, con colores de su bandera.",
+    "hashtags": [
+      "#GlobalDays",
+      "#IN"
+    ],
+    "assets": {
+      "instagram_square": "campaigns/ade822dce794/instagram-square.svg"
+    },
+    "generation": {
+      "adapter": "deterministic-local",
+      "external_ai_called": false
+    },
+    "approval": {
+      "required": true,
+      "approved_by": null
+    },
+    "auto_publish": false
+  }
+]

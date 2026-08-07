@@ -1,0 +1,25 @@
+{
+  "campaign_id": "9bc6805a0a61",
+  "country_code": "PE",
+  "holiday": "Fiestas Patrias",
+  "publish_at_utc": "2026-07-28T14:00:00+00:00",
+  "publish_timezone": "America/Lima",
+  "copy": "Celebremos Fiestas Patrias: una historia que nos une",
+  "alt_text": "Campaña de Fiestas Patrias para Perú, con colores de su bandera.",
+  "hashtags": [
+    "#GlobalDays",
+    "#PE"
+  ],
+  "assets": {
+    "instagram_square": "campaigns/9bc6805a0a61/instagram-square.svg"
+  },
+  "generation": {
+    "adapter": "deterministic-local",
+    "external_ai_called": false
+  },
+  "approval": {
+    "required": true,
+    "approved_by": null
+  },
+  "auto_publish": false
+}
